@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Django
+db.sqlite3
+
+# Virtual env
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Angular
+.angular/
+.cache/
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store

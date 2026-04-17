@@ -1,0 +1,31 @@
+<h1 class="page-title">Create New Prompt</h1>
+
+<div class="form-card">
+
+  <label>Title</label>
+  <input
+    type="text"
+    [(ngModel)]="title"
+    placeholder="Enter prompt title"
+  >
+
+  <label>Content</label>
+  <textarea
+    rows="6"
+    [(ngModel)]="content"
+    placeholder="Write prompt content"
+  ></textarea>
+
+  <label>Complexity (1 - 10)</label>
+  <input
+    type="number"
+    [(ngModel)]="complexity"
+    min="1"
+    max="10"
+  >
+
+  <button (click)="addPrompt()">
+    Add Prompt
+  </button>
+
+</div>

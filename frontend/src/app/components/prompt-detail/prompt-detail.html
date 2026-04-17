@@ -1,0 +1,35 @@
+<h1 class="page-title">Prompt Details</h1>
+
+<div *ngIf="loading" class="loading">
+  Loading...
+</div>
+
+<div *ngIf="!loading && prompt" class="detail-card">
+
+  <h2>{{ prompt.title }}</h2>
+
+  <p class="content">
+    {{ prompt.content }}
+  </p>
+
+  <div class="meta-row">
+
+    <span
+      class="badge"
+      [ngClass]="getComplexityClass(prompt.complexity)"
+    >
+      {{ getComplexityLabel(prompt.complexity) }}
+      {{ prompt.complexity }}
+    </span>
+
+    <span class="views">
+      👁 Views: {{ prompt.view_count }}
+    </span>
+
+  </div>
+
+  <a routerLink="/" class="back-btn">
+    ← Back to Home
+  </a>
+
+</div>

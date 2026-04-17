@@ -1,0 +1,34 @@
+<h1 class="title">Explore Prompts</h1>
+
+<h2 class="sub-title">Prompt Library</h2>
+
+<a routerLink="/add" class="add-btn">+ Add Prompt</a>
+
+<div class="grid">
+
+  <div class="card" *ngFor="let prompt of prompts">
+
+    <h2>{{ prompt.title }}</h2>
+
+    <div class="badge-row">
+
+      <span
+        class="badge"
+        [ngClass]="getComplexityClass(prompt.complexity)"
+      >
+        {{ getComplexityLabel(prompt.complexity) }}
+        {{ prompt.complexity }}
+      </span>
+
+    </div>
+
+    <a
+      [routerLink]="['/prompt', prompt.id]"
+      class="view-btn"
+    >
+      View Details
+    </a>
+
+  </div>
+
+</div>
